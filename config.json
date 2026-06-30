@@ -1,0 +1,17 @@
+{
+    "apktool_jar": "/tools/mobile/utils/apktool_2.12.1.jar",
+    "signer_jar": "/tools/mobile/utils/uber-apk-signer-1.3.0.jar",
+    "shell_dex": "shell_files/classes.dex",
+    "shell_libs": "shell_files/libs",
+    "temp_dir": "apkDecompile",
+    "keystore_path": "test-key.jks",
+    "keystore_password": "android123",
+    "key_alias": "apkshell",
+    "key_password": "android123",
+    "proxy_app_name": "com.example.protect.StubApplication",
+    "meta_key": "APPLICATION_CLASS_NAME",
+    "sign_apk": true,
+    "debug": false,
+    "clean_temp": true,
+    "verify": true
+}
